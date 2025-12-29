@@ -1,0 +1,7 @@
+NOMBRE	CEDULA	EDAD	DIAGNOSTICO	PRIORIDAD
+-------------------------------------------------------------
+Raul	333333333	11	Fiebre	Baja
+aaa	111111111	11	asma	Baja
+julian	555555555	55	diabetes	Media
+ever	333777444888222	0	tos	Alta
+Luis	555555555555555	33	Fractura	Alta
